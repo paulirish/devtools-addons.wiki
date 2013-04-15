@@ -14,3 +14,13 @@ captureCalls('document.getElementById') to show a stack trace for document.getEl
 ## Grep.js
 
 * Site: https://gist.github.com/nicdaCosta/4072412
+
+## dataUrl.js
+
+Add dataurl.js for loading all images on page as data urls
+* Site: https://github.com/bgrins/devtools-snippets/blob/master/dataurl.js
+
+## jQuerify
+
+Add jQuery to any page
+* Site: https://github.com/bgrins/devtools-snippets/blob/master/jquerify.js
