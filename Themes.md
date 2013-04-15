@@ -24,3 +24,10 @@ Nice post from Addy Osmani regarding themes.
 Blog post and screencast how to style the Chrome Dev Tools.
 
 * Site: http://simonowendesign.co.uk/blog/2012/11/04/styling-the-chrome-dev-tools/
+
+
+## Chrome Dev Tools Images
+
+List showing available images for Chrome Dev Tools.
+
+* Site: https://github.com/simonowendesign/chrome-dev-tools-images
