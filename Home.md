@@ -1,1 +1,2 @@
-Welcome to the devtools-snippets wiki!
+## [[Snippets]]
+## [[Extensions]]
