@@ -1,2 +1,3 @@
 ## [[Snippets]]
 ## [[Extensions]]
+## [[Themes]]
