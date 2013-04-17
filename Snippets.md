@@ -4,6 +4,12 @@ Prepend the debugger statement to a function as easy as stopBefore('Element.prot
 
 * Site: https://gist.github.com/NV/5376464
 
+## debugAccess
+
+Breakpoint on access to any property
+
+* Site: https://gist.github.com/dmethvin/1676346
+
 ## captureCalls.js
 
 captureCalls('document.getElementById') to show a stack trace for document.getElementById on its every call
