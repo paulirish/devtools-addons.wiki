@@ -3,6 +3,7 @@
 Prepend the debugger statement to a function as easy as stopBefore('Element.prototype.removeChild').
 
 * Site: https://gist.github.com/NV/5376464
+* Also for logging: https://gist.github.com/johan/5436827
 
 ## debugAccess
 
