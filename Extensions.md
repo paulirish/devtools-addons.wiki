@@ -1,3 +1,9 @@
+## Chrome Logger
+
+* description: Chrome Logger is a Google Chrome extension for debugging server side applications in the Chrome console.
+* site: http://craig.is/writing/chrome-logger
+* github: https://github.com/ccampbell/chromelogger
+
 ## JSRunTime
 
 * G+ post: https://plus.google.com/+AddyOsmani/posts/ih85hKCyGve?
