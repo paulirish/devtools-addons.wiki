@@ -20,7 +20,7 @@ captureCalls('document.getElementById') to show a stack trace for document.getEl
 
 ## Grep.js
 
-* Site: https://gist.github.com/nicdaCosta/4072412 `Object.prototype.grep` ignoring any inherited properties
+* Site: https://gist.github.com/nicdaCosta/4072412 `Object.prototype.grep`, skipping inherited properties
 * Also: https://gist.github.com/johan/5550897 `grep` and `grep.own`, for inherited or non-inherited ditto
 
 ## dataUrl.js
