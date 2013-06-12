@@ -32,3 +32,10 @@ Add dataurl.js for loading all images on page as data urls
 
 Add jQuery to any page
 * Site: https://github.com/bgrins/devtools-snippets/blob/master/jquerify.js
+
+## showheaders.js
+View the HTTP headers for all assets
+* Code: https://github.com/bgrins/devtools-snippets/blob/master/snippets/showheaders.js
+
+<hr> 
+See also: https://github.com/bgrins/devtools-snippets
