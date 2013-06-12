@@ -1,3 +1,5 @@
+![](http://i.imgur.com/EoenLrV.png)
+
 ## stopBefore.js
 
 Prepend the debugger statement to a function as easy as stopBefore('Element.prototype.removeChild').
