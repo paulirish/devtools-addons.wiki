@@ -10,4 +10,11 @@
 * Source: https://github.com/anvaka/jsruntime
 * Install: https://chrome.google.com/webstore/detail/js-runtime-inspector/iilpjebedgohcmlffhnkhbjhabkdhfmn
 
+## setInterval sniffer
+
+[![setInterval sniffer screenshot](https://a248.e.akamai.net/camo.github.com/bda3caa26dc19d01b8852786ad126fb4d635ab11/687474703a2f2f6e762e6769746875622e696f2f736574496e74657276616c2d736e69666665722f736574496e74657276616c2d736e69666665722e706e67)](https://github.com/NV/setInterval-sniffer)
+
+* description: Keep tabs on your uncleared intervals. Hunt down lags and memory leaks.
+* github: https://github.com/NV/setInterval-sniffer
+
 # [This enormous list from Addy](http://addyosmani.com/blog/devtools-extensions-for-webapp-developers/)
