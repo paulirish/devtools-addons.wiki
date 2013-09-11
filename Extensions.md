@@ -24,4 +24,10 @@
 * Install: https://chrome.google.com/webstore/detail/setinterval-sniffer/odkgihncjgklajjabihpoipfnpcjhdno
 * github: https://github.com/NV/setInterval-sniffer
 
+## Sencha Inspector
+
+http://bruno.tavares.me/sencha-touch/app-inspector-for-sencha/
+
+![](http://bruno.tavares.me/wp-content/uploads/2013/08/sencha-inspector-components.jpg)
+
 # [This enormous list from Addy](http://addyosmani.com/blog/devtools-extensions-for-webapp-developers/)
