@@ -28,17 +28,17 @@ captureCalls('document.getElementById') to show a stack trace for document.getEl
 ## dataUrl.js
 
 Add dataurl.js for loading all images on page as data urls
-* Site: https://github.com/bgrins/devtools-snippets/blob/master/snippets/dataurl.js
+* Site: http://bgrins.github.io/devtools-snippets/#dataurl
 
 ## jQuerify
 
 Add jQuery to any page
-* Site: https://github.com/bgrins/devtools-snippets/blob/master/snippets/jquerify.js
+* Site: http://bgrins.github.io/devtools-snippets/#jquerify
 
 ## showheaders.js
 
 View the HTTP headers for the current URL (using a console.table)
-* Site: https://github.com/bgrins/devtools-snippets/blob/master/snippets/showheaders.js
+* Site: http://bgrins.github.io/devtools-snippets/#showheaders
 
 <hr> 
-See also: https://github.com/bgrins/devtools-snippets.
+See also: http://bgrins.github.io/devtools-snippets/
