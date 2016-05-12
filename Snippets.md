@@ -7,11 +7,11 @@ Prepend the debugger statement to a function as easy as stopBefore('Element.prot
 * Site: https://gist.github.com/NV/5376464
 * Also for logging: https://gist.github.com/johan/5436827
 
-## debugAccess
+## break on property read/write
 
 Breakpoint on access to any property
 
-* Site: https://gist.github.com/dmethvin/1676346
+* Site: https://github.com/paulirish/break-on-access
 
 ## captureCalls.js
 
